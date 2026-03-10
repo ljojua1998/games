@@ -14,7 +14,16 @@
     "skipLibCheck": true,
     "skipDefaultLibCheck": true,
     "baseUrl": ".",
-    "paths": {}
+    "paths": {
+      "@games/shared-auth": ["libs/shared/auth/src/index.ts"],
+      "@games/shared-supabase": ["libs/shared/supabase/src/index.ts"],
+      "@games/shared-coins": ["libs/shared/coins/src/index.ts"],
+      "@games/shared-leaderboard": ["libs/shared/leaderboard/src/index.ts"],
+      "@games/shared-game-bridge": ["libs/shared/game-bridge/src/index.ts"],
+      "@games/shared-ui": ["libs/shared/ui/src/index.ts"],
+      "@games/lib-game-dino": ["libs/games/game-dino/src/index.ts"],
+      "@games/lib-game-bird": ["libs/games/game-bird/src/index.ts"]
+    }
   },
   "exclude": ["node_modules", "tmp"]
 }
